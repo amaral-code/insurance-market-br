@@ -70,6 +70,9 @@ def visual(name: str, kind: str, box: tuple[int, int, int, int], roles: dict[str
         body["objects"] = {"data": [{"properties": {"mode": literal("'Dropdown'")}}], "header": [{"properties": {"show": literal("false")}}]}
     if kind == "card":
         body["objects"] = {"labels": [{"properties": {"labelDisplayUnits": literal("1D")}}]}
+    if kind == "clusteredBarChart":  # the format of the measure already divides by a billion
+        units = {"labelDisplayUnits": literal("1D")}
+        body["objects"] = {"valueAxis": [{"properties": units}], "labels": [{"properties": {"show": literal("true"), **units}}]}
     return {"$schema": f"{SCHEMA}/item/report/definition/visualContainer/2.15.0/schema.json", "name": name,
             "position": {"x": x, "y": y, "z": 0, "height": h, "width": w, "tabOrder": 0}, "visual": body}
 

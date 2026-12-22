@@ -3,7 +3,7 @@ table Metrics
 
 	/// Written premium of the last 12 months.
 	measure Premium = CALCULATE(SUM(Insurance[Written]), Months[Years ago] = 0)
-		formatString: \R\$ #,0.0,,,\ \b\i
+		formatString: \R\$ #,0,,,.0\ \b\i
 		lineageTag: bb42969e-cc04-543c-8c03-ba2b63bae552
 
 	/// Share of the line or of the market, last 12 months.
@@ -33,7 +33,7 @@ table Metrics
 
 	/// Before reinsurance, administrative cost and taxes.
 	measure Result = CALCULATE(SUM(Insurance[Earned]) - SUM(Insurance[Claims]) - SUM(Insurance[Commission]), Months[Years ago] = 0)
-		formatString: \R\$ #,0.0,,,\ \b\i
+		formatString: \R\$ #,0,,,.0\ \b\i
 		lineageTag: b0722216-bbb8-5c95-bf04-9ab357f9e108
 
 	/// One year, above inflation.
@@ -53,7 +53,7 @@ table Metrics
 
 	/// Written premium by state, last 12 months.
 	measure 'Premium by state' = CALCULATE(SUM(States[Written]), Months[Years ago] = 0)
-		formatString: \R\$ #,0.0,,,\ \b\i
+		formatString: \R\$ #,0,,,.0\ \b\i
 		lineageTag: f9e25b16-bf26-5f40-b4be-ea1c2f7ed10c
 
 	column Unused

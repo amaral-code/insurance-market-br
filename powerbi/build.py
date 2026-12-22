@@ -8,7 +8,7 @@ from powerbi.pbip import build, text, visual
 HERE = Path(__file__).resolve().parent
 NAME = "Insurance Market"
 DATA_URL = "https://raw.githubusercontent.com/amaral-code/insurance-market-br/main/powerbi/data/"
-MONEY = "\\R\\$ #,0.0,,,\\ \\b\\i"
+MONEY = "\\R\\$ #,0,,,.0\\ \\b\\i"
 TABLES = {
     "Insurance": {"columns": {"Month": "dateTime", "Insurer": "string", "Line": "string", "Written": "int64", "Earned": "int64", "Claims": "int64", "Commission": "int64", "Written real": "int64"},
                   "hidden": ("Written", "Earned", "Claims", "Commission", "Written real")},
