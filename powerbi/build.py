@@ -55,17 +55,17 @@ def pages() -> list:
     return [
         ("market", "Market", [
             text("title", (40, 20, 1300, 90), "Brazilian insurance market", "Last 12 months. Source: SUSEP. DPVAT and savings plans are not included."), head,
-            *[visual(f"card{i}", "card", (40 + i * 470, 130, 430, 150), {"Values": [f"Measures.{m}"]}, m) for i, m in enumerate(cards)],
-            visual("byInsurer", "tableEx", (40, 310, 1100, 730), {"Values": ["Insurance.Insurer", *[f"Measures.{m}" for m in ("Premium", "Share", "Share change (pp)", "Loss ratio", "Commission ratio", "Result")]]}, "Insurers", ("Measures.Premium", "Descending")),
-            visual("byLine", "clusteredBarChart", (1180, 310, 700, 730), {"Category": ["Lines.Line"], "Y": ["Measures.Loss ratio"]}, "Loss ratio by line", ("Measures.Loss ratio", "Descending"))]),
+            *[visual(f"card{i}", "card", (40 + i * 470, 130, 430, 150), {"Values": [f"Metrics.{m}"]}, m) for i, m in enumerate(cards)],
+            visual("byInsurer", "tableEx", (40, 310, 1100, 730), {"Values": ["Insurance.Insurer", *[f"Metrics.{m}" for m in ("Premium", "Share", "Share change (pp)", "Loss ratio", "Commission ratio", "Result")]]}, "Insurers", ("Metrics.Premium", "Descending")),
+            visual("byLine", "clusteredBarChart", (1180, 310, 700, 730), {"Category": ["Lines.Line"], "Y": ["Metrics.Loss ratio"]}, "Loss ratio by line", ("Metrics.Loss ratio", "Descending"))]),
         ("claims", "Claims over time", [
             text("title", (40, 20, 1300, 90), "Loss ratio over time", "Rolling 12 months, so one storm does not look like a trend."), head,
             visual("insurerFilter", "slicer", (1100, 20, 380, 90), {"Values": ["Insurance.Insurer"]}, "Insurer"),
-            visual("lossLine", "lineChart", (40, 130, 1840, 910), {"Category": ["Months.Month"], "Y": ["Measures.Loss ratio, 12 months"]}, "Claims over earned premium")]),
+            visual("lossLine", "lineChart", (40, 130, 1840, 910), {"Category": ["Months.Month"], "Y": ["Metrics.Loss ratio, 12 months"]}, "Claims over earned premium")]),
         ("states", "Auto by state", [
             text("title", (40, 20, 1840, 90), "Auto by state, whole market", "By insurer the state is not reliable: some book premium at the head office."),
-            visual("stateRatio", "clusteredBarChart", (40, 130, 900, 910), {"Category": ["States.State"], "Y": ["Measures.Claims paid by state"]}, "Claims paid over written premium", ("Measures.Claims paid by state", "Descending")),
-            visual("statePremium", "clusteredBarChart", (980, 130, 900, 910), {"Category": ["States.State"], "Y": ["Measures.Premium by state"]}, "Written premium", ("Measures.Premium by state", "Descending"))]),
+            visual("stateRatio", "clusteredBarChart", (40, 130, 900, 910), {"Category": ["States.State"], "Y": ["Metrics.Claims paid by state"]}, "Claims paid over written premium", ("Metrics.Claims paid by state", "Descending")),
+            visual("statePremium", "clusteredBarChart", (980, 130, 900, 910), {"Category": ["States.State"], "Y": ["Metrics.Premium by state"]}, "Written premium", ("Metrics.Premium by state", "Descending"))]),
     ]
 
 

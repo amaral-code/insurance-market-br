@@ -39,11 +39,11 @@ def table_tmdl(name: str, columns: dict[str, str], hidden: tuple = (), formats: 
 
 
 def measures_tmdl(measures: list[tuple[str, str, str, str]]) -> str:
-    out = ["table Measures", f"\tlineageTag: {tag('Measures')}", ""]
+    out = ["table Metrics", f"\tlineageTag: {tag('Metrics')}", ""]
     for name, dax, form, doc in measures:
-        out += [f"\t/// {doc}", f"\tmeasure {quoted(name)} = {dax}", f"\t\tformatString: {form}", f"\t\tlineageTag: {tag('Measures', name)}", ""]
-    out += ["\tcolumn Unused", "\t\tdataType: string", "\t\tisHidden", f"\t\tlineageTag: {tag('Measures', 'Unused')}", "\t\tsummarizeBy: none", "\t\tsourceColumn: Unused", "",
-            "\tpartition Measures = m", "\t\tmode: import", "\t\tsource = #table(type table [Unused = text], {})", ""]
+        out += [f"\t/// {doc}", f"\tmeasure {quoted(name)} = {dax}", f"\t\tformatString: {form}", f"\t\tlineageTag: {tag('Metrics', name)}", ""]
+    out += ["\tcolumn Unused", "\t\tdataType: string", "\t\tisHidden", f"\t\tlineageTag: {tag('Metrics', 'Unused')}", "\t\tsummarizeBy: none", "\t\tsourceColumn: Unused", "",
+            "\tpartition Metrics = m", "\t\tmode: import", "\t\tsource = #table(type table [Unused = text], {})", ""]
     return "\n".join(out)
 
 
@@ -52,9 +52,9 @@ def literal(value: str) -> dict:
 
 
 def field(ref: str, active: bool = False) -> dict:
-    """'Measures.X' is a measure; 'Table.X' is a column."""
+    """'Metrics.X' is a measure; 'Table.X' is a column."""
     table, name = ref.split(".", 1)
-    kind = "Measure" if table == "Measures" else "Column"
+    kind = "Measure" if table == "Metrics" else "Column"
     out = {"field": {kind: {"Expression": {"SourceRef": {"Entity": table}}, "Property": name}}, "queryRef": ref, "nativeQueryRef": name}
     return out | ({"active": True} if active else {})
 
@@ -124,7 +124,7 @@ expression ReadCsv =
 	annotation PBI_ResultType = Function
 
 ''')
-    refs = "\n".join(f"ref table {quoted(t)}" for t in [*tables, "Measures"])
+    refs = "\n".join(f"ref table {quoted(t)}" for t in [*tables, "Metrics"])
     put(d / "model.tmdl", "model Model\n\tculture: en-US\n\tdefaultPowerBIDataSourceVersion: powerBI_V3\n\tdiscourageImplicitMeasures\n"
         "\tsourceQueryCulture: en-US\n\tdataAccessOptions\n\t\tlegacyRedirects\n\t\treturnErrorValuesAsNull\n\n"
         f"annotation __PBI_TimeIntelligenceEnabled = 0\n\n{refs}\n\nref cultureInfo en-US\n\n")
@@ -133,7 +133,7 @@ expression ReadCsv =
         put(d / "relationships.tmdl", "\n".join(rel) + "\n")
     for table, spec in tables.items():
         put(d / f"tables/{table}.tmdl", table_tmdl(table, **spec))
-    put(d / "tables/Measures.tmdl", measures_tmdl(measures))
+    put(d / "tables/Metrics.tmdl", measures_tmdl(measures))
 
     r = report / "definition"
     theme = "Fluent2-CY26SU11"

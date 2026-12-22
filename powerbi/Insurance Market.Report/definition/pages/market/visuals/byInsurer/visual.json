@@ -34,13 +34,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Measures"
+                      "Entity": "Metrics"
                     }
                   },
                   "Property": "Premium"
                 }
               },
-              "queryRef": "Measures.Premium",
+              "queryRef": "Metrics.Premium",
               "nativeQueryRef": "Premium"
             },
             {
@@ -48,13 +48,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Measures"
+                      "Entity": "Metrics"
                     }
                   },
                   "Property": "Share"
                 }
               },
-              "queryRef": "Measures.Share",
+              "queryRef": "Metrics.Share",
               "nativeQueryRef": "Share"
             },
             {
@@ -62,13 +62,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Measures"
+                      "Entity": "Metrics"
                     }
                   },
                   "Property": "Share change (pp)"
                 }
               },
-              "queryRef": "Measures.Share change (pp)",
+              "queryRef": "Metrics.Share change (pp)",
               "nativeQueryRef": "Share change (pp)"
             },
             {
@@ -76,13 +76,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Measures"
+                      "Entity": "Metrics"
                     }
                   },
                   "Property": "Loss ratio"
                 }
               },
-              "queryRef": "Measures.Loss ratio",
+              "queryRef": "Metrics.Loss ratio",
               "nativeQueryRef": "Loss ratio"
             },
             {
@@ -90,13 +90,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Measures"
+                      "Entity": "Metrics"
                     }
                   },
                   "Property": "Commission ratio"
                 }
               },
-              "queryRef": "Measures.Commission ratio",
+              "queryRef": "Metrics.Commission ratio",
               "nativeQueryRef": "Commission ratio"
             },
             {
@@ -104,13 +104,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Measures"
+                      "Entity": "Metrics"
                     }
                   },
                   "Property": "Result"
                 }
               },
-              "queryRef": "Measures.Result",
+              "queryRef": "Metrics.Result",
               "nativeQueryRef": "Result"
             }
           ]
@@ -123,7 +123,7 @@
               "Measure": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "Measures"
+                    "Entity": "Metrics"
                   }
                 },
                 "Property": "Premium"

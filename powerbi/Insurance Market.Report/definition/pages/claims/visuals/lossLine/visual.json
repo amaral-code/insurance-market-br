@@ -39,13 +39,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Measures"
+                      "Entity": "Metrics"
                     }
                   },
                   "Property": "Loss ratio, 12 months"
                 }
               },
-              "queryRef": "Measures.Loss ratio, 12 months",
+              "queryRef": "Metrics.Loss ratio, 12 months",
               "nativeQueryRef": "Loss ratio, 12 months"
             }
           ]

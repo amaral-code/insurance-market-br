@@ -1,68 +1,68 @@
-table Measures
-	lineageTag: e6b7714a-9fc7-50a1-99fe-4a41f293fc3c
+table Metrics
+	lineageTag: 0e7251de-c1da-594f-8744-ad55c3314776
 
 	/// Written premium of the last 12 months.
 	measure Premium = CALCULATE(SUM(Insurance[Written]), Months[Years ago] = 0)
 		formatString: \R\$ #,0.0,,,\ \b\i
-		lineageTag: 9ae18dcd-3f86-5d58-a2c2-ed08b00c62f3
+		lineageTag: bb42969e-cc04-543c-8c03-ba2b63bae552
 
 	/// Share of the line or of the market, last 12 months.
 	measure Share = DIVIDE([Premium], CALCULATE([Premium], REMOVEFILTERS(Insurance[Insurer])))
 		formatString: 0.0%
-		lineageTag: 9b38255c-0da2-50c8-9872-89c9f2b82e37
+		lineageTag: 3233c2e1-d86d-5935-84e2-160fb4c3fc03
 
 	/// Same calculation, three years before.
 	measure 'Share three years ago' = DIVIDE(CALCULATE(SUM(Insurance[Written]), Months[Years ago] = 3), CALCULATE(SUM(Insurance[Written]), Months[Years ago] = 3, REMOVEFILTERS(Insurance[Insurer])))
 		formatString: 0.0%
-		lineageTag: 1b8fdc87-3ab0-5148-ad62-118a83c4c42f
+		lineageTag: 7c1d2d6a-7862-5a50-9afc-33bb5dc88a3c
 
 	/// Percentage points in three years.
 	measure 'Share change (pp)' = 100 * ([Share] - [Share three years ago])
 		formatString: +0.0;-0.0;0.0
-		lineageTag: 8a5917d1-f155-53e5-8847-6dcdbaff1d50
+		lineageTag: df44beaa-c2fe-53a1-b5e1-71d95e77b0c8
 
 	/// Claims incurred over earned premium, last 12 months.
 	measure 'Loss ratio' = CALCULATE(DIVIDE(SUM(Insurance[Claims]), SUM(Insurance[Earned])), Months[Years ago] = 0)
 		formatString: 0.0%
-		lineageTag: ee9ecf9c-7b30-542c-8e9d-047733d7f269
+		lineageTag: 91f7ee80-33c1-560f-8270-aa79da40a4d2
 
 	/// Commission over earned premium, last 12 months.
 	measure 'Commission ratio' = CALCULATE(DIVIDE(SUM(Insurance[Commission]), SUM(Insurance[Earned])), Months[Years ago] = 0)
 		formatString: 0.0%
-		lineageTag: bd20fb2e-e86b-5c20-82f7-7bd9c211b940
+		lineageTag: 5c2c8246-89d8-55b7-b86a-af9747e8e95f
 
 	/// Before reinsurance, administrative cost and taxes.
 	measure Result = CALCULATE(SUM(Insurance[Earned]) - SUM(Insurance[Claims]) - SUM(Insurance[Commission]), Months[Years ago] = 0)
 		formatString: \R\$ #,0.0,,,\ \b\i
-		lineageTag: e32681f5-5fb9-5b5f-af30-1091535b3c1b
+		lineageTag: b0722216-bbb8-5c95-bf04-9ab357f9e108
 
 	/// One year, above inflation.
 	measure 'Real growth' = DIVIDE(CALCULATE(SUM(Insurance[Written real]), Months[Years ago] = 0), CALCULATE(SUM(Insurance[Written real]), Months[Years ago] = 1)) - 1
 		formatString: 0.0%
-		lineageTag: 7f5a5e2a-1003-5b0f-97b2-05f0c726b2c6
+		lineageTag: bc8a6ffe-6618-5e35-b557-a7f716584fb1
 
 	/// Rolling, for the line chart.
 	measure 'Loss ratio, 12 months' = VAR last = MAX(Months[Month]) VAR period = DATESINPERIOD(Months[Month], last, -12, MONTH) RETURN CALCULATE(DIVIDE(SUM(Insurance[Claims]), SUM(Insurance[Earned])), REMOVEFILTERS(Months), period)
 		formatString: 0.0%
-		lineageTag: fec86b88-e58e-599f-a596-d8ad73859335
+		lineageTag: 51c09a00-a93d-5011-9fd7-0ef815fe61af
 
 	/// Claims paid over written premium, whole market.
 	measure 'Claims paid by state' = CALCULATE(DIVIDE(SUM(States[Claims paid]), SUM(States[Written])), Months[Years ago] = 0)
 		formatString: 0.0%
-		lineageTag: ae46408e-fb20-5f04-85ad-a717ebecf2e2
+		lineageTag: 4142922e-b288-5a4b-ab76-0b8c86391d64
 
 	/// Written premium by state, last 12 months.
 	measure 'Premium by state' = CALCULATE(SUM(States[Written]), Months[Years ago] = 0)
 		formatString: \R\$ #,0.0,,,\ \b\i
-		lineageTag: 2439c6bd-ea31-53f0-8185-b8b3b5ccdea1
+		lineageTag: f9e25b16-bf26-5f40-b4be-ea1c2f7ed10c
 
 	column Unused
 		dataType: string
 		isHidden
-		lineageTag: cacbe89f-917d-557f-b275-191670b0c94e
+		lineageTag: b4c42af3-bb8a-570d-bf33-7af2e54cbb7e
 		summarizeBy: none
 		sourceColumn: Unused
 
-	partition Measures = m
+	partition Metrics = m
 		mode: import
 		source = #table(type table [Unused = text], {})

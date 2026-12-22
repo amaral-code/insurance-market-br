@@ -76,9 +76,15 @@ def test_power_bi_tables_match_the_results():
 
 
 def test_visuals_and_measures_use_fields_that_exist():
-    known = {f"{t}.{c}" for t, spec in TABLES.items() for c in spec["columns"]} | {f"Measures.{m[0]}" for m in MEASURES}
+    known = {f"{t}.{c}" for t, spec in TABLES.items() for c in spec["columns"]} | {f"Metrics.{m[0]}" for m in MEASURES}
     used = {ref for path in (ROOT / f"powerbi/{NAME}.Report/definition/pages").rglob("visual.json") for ref in re.findall(r'"queryRef": "([^"]+)"', path.read_text(encoding="utf-8"))}
     assert used and used <= known
     for name, dax, *_ in MEASURES:
         for table, column in re.findall(r"(\w+)\[([^\]]+)\]", dax):
             assert column in TABLES[table]["columns"], name
+
+
+def test_no_table_with_a_name_reserved_by_power_bi():
+    """Power BI Desktop refuses to open a model with a table called Measures."""
+    tables = ROOT / "powerbi/Insurance Market.SemanticModel/definition/tables"
+    assert not [f for f in tables.glob("*.tmdl") if f.stem.lower() in {"measures", "model"}]

@@ -20,13 +20,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Measures"
+                      "Entity": "Metrics"
                     }
                   },
                   "Property": "Real growth"
                 }
               },
-              "queryRef": "Measures.Real growth",
+              "queryRef": "Metrics.Real growth",
               "nativeQueryRef": "Real growth"
             }
           ]
