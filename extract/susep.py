@@ -11,6 +11,8 @@ import zipfile
 from pathlib import Path
 
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util import Retry
 
 RAW = Path(__file__).resolve().parents[1] / "data" / "raw"
 URL = "https://www2.susep.gov.br/redarq.asp?arq=BaseCompleta%2ezip"
@@ -19,12 +21,19 @@ IPCA = "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dat
 HEADERS = {"User-Agent": "Mozilla/5.0"}
 
 
+def web() -> requests.Session:
+    """SUSEP drops connections now and then: wait and try again before giving up."""
+    session = requests.Session()
+    session.mount("https://", HTTPAdapter(max_retries=Retry(total=4, backoff_factor=5, status_forcelist=[500, 502, 503, 504])))
+    return session
+
+
 class RemoteFile(io.RawIOBase):
     """A file on the web that zipfile can seek and read."""
 
     def __init__(self, url: str, session: requests.Session):
         self.url, self.session, self.position = url, session, 0
-        answer = session.get(url, headers={**HEADERS, "Range": "bytes=0-0"}, timeout=120)
+        answer = session.get(url, headers={**HEADERS, "Range": "bytes=0-0"}, timeout=(30, 120))
         if answer.status_code != 206:
             raise OSError(f"server did not accept a partial request (status {answer.status_code})")
         self.size = int(answer.headers["Content-Range"].split("/")[1])
@@ -69,7 +78,7 @@ def main() -> None:
     refresh = "--refresh" in sys.argv
     missing = [m for m in MEMBERS if refresh or not (RAW / m).exists()]
     if missing:
-        with requests.Session() as session, zipfile.ZipFile(io.BufferedReader(RemoteFile(URL, session), 1 << 24)) as z:
+        with web() as session, zipfile.ZipFile(io.BufferedReader(RemoteFile(URL, session), 1 << 24)) as z:
             for name in missing:
                 to_utf8(z.open(name), RAW / name)  # zipfile checks the CRC of each member
                 print(f"{name}: {(RAW / name).stat().st_size / 1e6:.0f} MB", flush=True)
