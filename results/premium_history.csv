@@ -1,0 +1,1431 @@
+month,line,premium
+2014-12,Auto,61.23015
+2014-12,Cargo,5.33891
+2014-12,Credit and surety,4.16567
+2014-12,Group life and credit life,45.6763
+2014-12,Housing,5.14575
+2014-12,Individual life,5.16105
+2014-12,Liability,2.51879
+2014-12,Other,2.98209
+2014-12,Property,23.92454
+2014-12,Rural,5.63311
+2015-01,Auto,61.1535
+2015-01,Cargo,5.37952
+2015-01,Credit and surety,4.2592
+2015-01,Group life and credit life,45.52388
+2015-01,Housing,5.18956
+2015-01,Individual life,5.00918
+2015-01,Liability,2.54367
+2015-01,Other,2.95035
+2015-01,Property,23.78523
+2015-01,Rural,5.58455
+2015-02,Auto,60.95437
+2015-02,Cargo,5.31388
+2015-02,Credit and surety,4.23485
+2015-02,Group life and credit life,45.39857
+2015-02,Housing,5.24866
+2015-02,Individual life,4.83874
+2015-02,Liability,2.46213
+2015-02,Other,2.73891
+2015-02,Property,23.44865
+2015-02,Rural,5.56455
+2015-03,Auto,61.25658
+2015-03,Cargo,5.31348
+2015-03,Credit and surety,4.2811
+2015-03,Group life and credit life,45.75526
+2015-03,Housing,5.30438
+2015-03,Individual life,4.70443
+2015-03,Liability,2.54604
+2015-03,Other,2.85603
+2015-03,Property,23.6668
+2015-03,Rural,5.4655
+2015-04,Auto,61.01852
+2015-04,Cargo,5.29162
+2015-04,Credit and surety,4.37598
+2015-04,Group life and credit life,45.71157
+2015-04,Housing,5.34329
+2015-04,Individual life,4.51063
+2015-04,Liability,2.58936
+2015-04,Other,2.74379
+2015-04,Property,23.50244
+2015-04,Rural,5.16227
+2015-05,Auto,60.59418
+2015-05,Cargo,5.2844
+2015-05,Credit and surety,4.43526
+2015-05,Group life and credit life,45.66109
+2015-05,Housing,5.38198
+2015-05,Individual life,4.3032
+2015-05,Liability,2.58102
+2015-05,Other,2.80565
+2015-05,Property,23.36913
+2015-05,Rural,4.89519
+2015-06,Auto,60.80091
+2015-06,Cargo,5.267
+2015-06,Credit and surety,4.44535
+2015-06,Group life and credit life,45.56357
+2015-06,Housing,5.41263
+2015-06,Individual life,4.18528
+2015-06,Liability,2.62463
+2015-06,Other,2.91655
+2015-06,Property,23.34531
+2015-06,Rural,4.71713
+2015-07,Auto,60.33109
+2015-07,Cargo,5.38464
+2015-07,Credit and surety,4.36433
+2015-07,Group life and credit life,45.31023
+2015-07,Housing,5.45784
+2015-07,Individual life,3.99379
+2015-07,Liability,2.63407
+2015-07,Other,2.86177
+2015-07,Property,23.29011
+2015-07,Rural,5.01778
+2015-08,Auto,59.87037
+2015-08,Cargo,5.36569
+2015-08,Credit and surety,4.60226
+2015-08,Group life and credit life,45.15249
+2015-08,Housing,5.47857
+2015-08,Individual life,4.01472
+2015-08,Liability,2.61819
+2015-08,Other,2.78653
+2015-08,Property,23.0424
+2015-08,Rural,5.4738
+2015-09,Auto,59.45534
+2015-09,Cargo,5.33663
+2015-09,Credit and surety,4.73208
+2015-09,Group life and credit life,45.15195
+2015-09,Housing,5.49888
+2015-09,Individual life,4.02663
+2015-09,Liability,2.57791
+2015-09,Other,2.82091
+2015-09,Property,22.95114
+2015-09,Rural,5.6638
+2015-10,Auto,58.78482
+2015-10,Cargo,5.27154
+2015-10,Credit and surety,4.6799
+2015-10,Group life and credit life,44.50576
+2015-10,Housing,5.52768
+2015-10,Individual life,4.02033
+2015-10,Liability,2.55593
+2015-10,Other,2.92773
+2015-10,Property,22.64596
+2015-10,Rural,5.74533
+2015-11,Auto,58.57994
+2015-11,Cargo,5.25262
+2015-11,Credit and surety,4.71741
+2015-11,Group life and credit life,44.36624
+2015-11,Housing,5.54523
+2015-11,Individual life,4.0479
+2015-11,Liability,2.57574
+2015-11,Other,2.82042
+2015-11,Property,22.8722
+2015-11,Rural,5.78748
+2015-12,Auto,58.1496
+2015-12,Cargo,5.11524
+2015-12,Credit and surety,4.80243
+2015-12,Group life and credit life,43.93644
+2015-12,Housing,5.55109
+2015-12,Individual life,4.05551
+2015-12,Liability,2.71617
+2015-12,Other,2.6986
+2015-12,Property,22.7687
+2015-12,Rural,5.81346
+2016-01,Auto,57.30765
+2016-01,Cargo,5.0894
+2016-01,Credit and surety,4.75091
+2016-01,Group life and credit life,43.4437
+2016-01,Housing,5.56316
+2016-01,Individual life,4.04862
+2016-01,Liability,2.73884
+2016-01,Other,2.80843
+2016-01,Property,22.72513
+2016-01,Rural,5.77201
+2016-02,Auto,56.92234
+2016-02,Cargo,5.05857
+2016-02,Credit and surety,4.71481
+2016-02,Group life and credit life,43.16192
+2016-02,Housing,5.55232
+2016-02,Individual life,4.07131
+2016-02,Liability,2.6585
+2016-02,Other,2.84694
+2016-02,Property,22.73011
+2016-02,Rural,5.76908
+2016-03,Auto,56.39387
+2016-03,Cargo,5.00931
+2016-03,Credit and surety,4.84905
+2016-03,Group life and credit life,42.78784
+2016-03,Housing,5.55544
+2016-03,Individual life,4.07955
+2016-03,Liability,2.63818
+2016-03,Other,2.71073
+2016-03,Property,22.51704
+2016-03,Rural,5.98297
+2016-04,Auto,55.73647
+2016-04,Cargo,4.99802
+2016-04,Credit and surety,4.84291
+2016-04,Group life and credit life,42.31086
+2016-04,Housing,5.5654
+2016-04,Individual life,4.09769
+2016-04,Liability,2.58961
+2016-04,Other,2.90698
+2016-04,Property,22.5371
+2016-04,Rural,6.23333
+2016-05,Auto,55.4398
+2016-05,Cargo,4.99637
+2016-05,Credit and surety,4.82547
+2016-05,Group life and credit life,41.9962
+2016-05,Housing,5.56435
+2016-05,Individual life,4.13688
+2016-05,Liability,2.6133
+2016-05,Other,2.67351
+2016-05,Property,22.43252
+2016-05,Rural,6.376
+2016-06,Auto,54.77178
+2016-06,Cargo,4.97281
+2016-06,Credit and surety,4.875
+2016-06,Group life and credit life,41.64156
+2016-06,Housing,5.56222
+2016-06,Individual life,4.14968
+2016-06,Liability,2.59514
+2016-06,Other,2.43932
+2016-06,Property,22.25086
+2016-06,Rural,6.64944
+2016-07,Auto,53.97422
+2016-07,Cargo,5.00169
+2016-07,Credit and surety,4.99531
+2016-07,Group life and credit life,41.28374
+2016-07,Housing,5.56367
+2016-07,Individual life,4.2125
+2016-07,Liability,2.59073
+2016-07,Other,2.483
+2016-07,Property,21.92268
+2016-07,Rural,6.46522
+2016-08,Auto,53.85124
+2016-08,Cargo,4.94383
+2016-08,Credit and surety,4.84602
+2016-08,Group life and credit life,41.06189
+2016-08,Housing,5.57938
+2016-08,Individual life,4.40082
+2016-08,Liability,2.64628
+2016-08,Other,2.56936
+2016-08,Property,21.76003
+2016-08,Rural,6.08213
+2016-09,Auto,53.27917
+2016-09,Cargo,4.92017
+2016-09,Credit and surety,4.72539
+2016-09,Group life and credit life,40.58722
+2016-09,Housing,5.5898
+2016-09,Individual life,4.44361
+2016-09,Liability,2.64363
+2016-09,Other,2.44219
+2016-09,Property,21.47698
+2016-09,Rural,5.84449
+2016-10,Auto,52.63242
+2016-10,Cargo,4.90192
+2016-10,Credit and surety,4.80229
+2016-10,Group life and credit life,40.21164
+2016-10,Housing,5.6043
+2016-10,Individual life,4.52588
+2016-10,Liability,2.64352
+2016-10,Other,2.27747
+2016-10,Property,21.47023
+2016-10,Rural,5.79927
+2016-11,Auto,52.478
+2016-11,Cargo,4.91318
+2016-11,Credit and surety,4.81854
+2016-11,Group life and credit life,40.06744
+2016-11,Housing,5.6029
+2016-11,Individual life,4.58445
+2016-11,Liability,2.63364
+2016-11,Other,2.41031
+2016-11,Property,21.09854
+2016-11,Rural,5.89217
+2016-12,Auto,52.1782
+2016-12,Cargo,4.88607
+2016-12,Credit and surety,5.10013
+2016-12,Group life and credit life,39.867
+2016-12,Housing,5.65904
+2016-12,Individual life,4.65586
+2016-12,Liability,2.63052
+2016-12,Other,2.68669
+2016-12,Property,21.17379
+2016-12,Rural,5.97293
+2017-01,Auto,52.27046
+2017-01,Cargo,4.88116
+2017-01,Credit and surety,5.23276
+2017-01,Group life and credit life,40.17059
+2017-01,Housing,5.6829
+2017-01,Individual life,4.72357
+2017-01,Liability,2.58597
+2017-01,Other,2.59771
+2017-01,Property,21.10277
+2017-01,Rural,6.20447
+2017-02,Auto,52.04729
+2017-02,Cargo,4.82234
+2017-02,Credit and surety,5.3084
+2017-02,Group life and credit life,40.12211
+2017-02,Housing,5.71509
+2017-02,Individual life,4.71235
+2017-02,Liability,2.67315
+2017-02,Other,2.54496
+2017-02,Property,21.01139
+2017-02,Rural,6.31134
+2017-03,Auto,52.30073
+2017-03,Cargo,4.83032
+2017-03,Credit and surety,5.22022
+2017-03,Group life and credit life,40.11001
+2017-03,Housing,5.74555
+2017-03,Individual life,4.7799
+2017-03,Liability,2.66144
+2017-03,Other,2.54975
+2017-03,Property,20.99682
+2017-03,Rural,6.39747
+2017-04,Auto,52.15231
+2017-04,Cargo,4.79401
+2017-04,Credit and surety,5.38581
+2017-04,Group life and credit life,40.20984
+2017-04,Housing,5.77149
+2017-04,Individual life,4.80409
+2017-04,Liability,2.64342
+2017-04,Other,2.30985
+2017-04,Property,20.84088
+2017-04,Rural,6.35205
+2017-05,Auto,52.39237
+2017-05,Cargo,4.77454
+2017-05,Credit and surety,5.57382
+2017-05,Group life and credit life,40.22125
+2017-05,Housing,5.80855
+2017-05,Individual life,4.9401
+2017-05,Liability,2.63234
+2017-05,Other,2.293
+2017-05,Property,20.84103
+2017-05,Rural,6.31459
+2017-06,Auto,52.58086
+2017-06,Cargo,4.77063
+2017-06,Credit and surety,5.67898
+2017-06,Group life and credit life,40.33416
+2017-06,Housing,5.85847
+2017-06,Individual life,4.98873
+2017-06,Liability,2.65794
+2017-06,Other,2.37982
+2017-06,Property,20.91177
+2017-06,Rural,6.33372
+2017-07,Auto,52.87783
+2017-07,Cargo,4.74557
+2017-07,Credit and surety,6.02903
+2017-07,Group life and credit life,40.62749
+2017-07,Housing,5.88677
+2017-07,Individual life,5.07275
+2017-07,Liability,2.64207
+2017-07,Other,2.35921
+2017-07,Property,21.12006
+2017-07,Rural,6.29037
+2017-08,Auto,53.10272
+2017-08,Cargo,4.79389
+2017-08,Credit and surety,6.17961
+2017-08,Group life and credit life,40.95638
+2017-08,Housing,5.91555
+2017-08,Individual life,5.09773
+2017-08,Liability,2.58123
+2017-08,Other,2.37681
+2017-08,Property,21.21979
+2017-08,Rural,6.38404
+2017-09,Auto,53.20509
+2017-09,Cargo,4.82636
+2017-09,Credit and surety,6.19206
+2017-09,Group life and credit life,41.15759
+2017-09,Housing,5.94525
+2017-09,Individual life,5.12907
+2017-09,Liability,2.57808
+2017-09,Other,2.36248
+2017-09,Property,21.19589
+2017-09,Rural,6.41444
+2017-10,Auto,53.66318
+2017-10,Cargo,4.88575
+2017-10,Credit and surety,6.19595
+2017-10,Group life and credit life,41.61151
+2017-10,Housing,5.98198
+2017-10,Individual life,5.24801
+2017-10,Liability,2.60554
+2017-10,Other,2.4149
+2017-10,Property,21.35465
+2017-10,Rural,6.56156
+2017-11,Auto,53.80305
+2017-11,Cargo,4.86379
+2017-11,Credit and surety,6.20084
+2017-11,Group life and credit life,41.64361
+2017-11,Housing,6.01211
+2017-11,Individual life,5.30354
+2017-11,Liability,2.5648
+2017-11,Other,2.304
+2017-11,Property,21.45246
+2017-11,Rural,6.59648
+2017-12,Auto,53.81697
+2017-12,Cargo,4.90992
+2017-12,Credit and surety,6.04534
+2017-12,Group life and credit life,41.55037
+2017-12,Housing,6.00307
+2017-12,Individual life,5.37652
+2017-12,Liability,2.5518
+2017-12,Other,2.16079
+2017-12,Property,21.41499
+2017-12,Rural,6.54342
+2018-01,Auto,54.29802
+2018-01,Cargo,4.94428
+2018-01,Credit and surety,6.02847
+2018-01,Group life and credit life,41.71755
+2018-01,Housing,6.04302
+2018-01,Individual life,5.45715
+2018-01,Liability,2.54804
+2018-01,Other,2.17399
+2018-01,Property,21.51088
+2018-01,Rural,6.52394
+2018-02,Auto,54.62463
+2018-02,Cargo,5.02069
+2018-02,Credit and surety,6.04113
+2018-02,Group life and credit life,42.04806
+2018-02,Housing,6.0663
+2018-02,Individual life,5.55713
+2018-02,Liability,2.4902
+2018-02,Other,2.3364
+2018-02,Property,21.40373
+2018-02,Rural,6.5166
+2018-03,Auto,54.51129
+2018-03,Cargo,5.07642
+2018-03,Credit and surety,6.19739
+2018-03,Group life and credit life,42.21819
+2018-03,Housing,6.08136
+2018-03,Individual life,5.59461
+2018-03,Liability,2.49955
+2018-03,Other,2.25451
+2018-03,Property,21.60245
+2018-03,Rural,6.48848
+2018-04,Auto,55.07983
+2018-04,Cargo,5.07273
+2018-04,Credit and surety,6.16765
+2018-04,Group life and credit life,42.46472
+2018-04,Housing,6.09444
+2018-04,Individual life,5.75018
+2018-04,Liability,2.51077
+2018-04,Other,2.27535
+2018-04,Property,21.75547
+2018-04,Rural,6.64698
+2018-05,Auto,55.07327
+2018-05,Cargo,5.13436
+2018-05,Credit and surety,6.16381
+2018-05,Group life and credit life,42.75877
+2018-05,Housing,6.12119
+2018-05,Individual life,5.79341
+2018-05,Liability,2.51591
+2018-05,Other,2.2916
+2018-05,Property,21.8386
+2018-05,Rural,6.7062
+2018-06,Auto,54.93176
+2018-06,Cargo,5.12528
+2018-06,Credit and surety,6.20599
+2018-06,Group life and credit life,42.81691
+2018-06,Housing,6.12258
+2018-06,Individual life,5.86478
+2018-06,Liability,2.51659
+2018-06,Other,2.37714
+2018-06,Property,21.89612
+2018-06,Rural,6.74191
+2018-07,Auto,55.07977
+2018-07,Cargo,5.18888
+2018-07,Credit and surety,6.0789
+2018-07,Group life and credit life,42.98569
+2018-07,Housing,6.13626
+2018-07,Individual life,5.86791
+2018-07,Liability,2.5494
+2018-07,Other,2.61661
+2018-07,Property,22.06303
+2018-07,Rural,6.87553
+2018-08,Auto,55.16622
+2018-08,Cargo,5.29097
+2018-08,Credit and surety,6.19251
+2018-08,Group life and credit life,43.11156
+2018-08,Housing,6.15094
+2018-08,Individual life,5.90334
+2018-08,Liability,2.62055
+2018-08,Other,2.566
+2018-08,Property,22.11058
+2018-08,Rural,6.97193
+2018-09,Auto,55.00174
+2018-09,Cargo,5.25468
+2018-09,Credit and surety,6.32253
+2018-09,Group life and credit life,43.23433
+2018-09,Housing,6.13857
+2018-09,Individual life,5.93477
+2018-09,Liability,2.6572
+2018-09,Other,2.62819
+2018-09,Property,22.22637
+2018-09,Rural,7.06494
+2018-10,Auto,55.10982
+2018-10,Cargo,5.29168
+2018-10,Credit and surety,6.3308
+2018-10,Group life and credit life,43.32726
+2018-10,Housing,6.13244
+2018-10,Individual life,6.00246
+2018-10,Liability,2.65889
+2018-10,Other,2.73755
+2018-10,Property,22.16827
+2018-10,Rural,7.06794
+2018-11,Auto,55.14922
+2018-11,Cargo,5.34853
+2018-11,Credit and surety,6.38967
+2018-11,Group life and credit life,43.56684
+2018-11,Housing,6.14009
+2018-11,Individual life,6.09584
+2018-11,Liability,2.72922
+2018-11,Other,2.80181
+2018-11,Property,22.37949
+2018-11,Rural,7.03008
+2018-12,Auto,55.02672
+2018-12,Cargo,5.41966
+2018-12,Credit and surety,6.46605
+2018-12,Group life and credit life,43.63899
+2018-12,Housing,5.70144
+2018-12,Individual life,6.12986
+2018-12,Liability,2.71527
+2018-12,Other,2.84623
+2018-12,Property,22.64222
+2018-12,Rural,7.03533
+2019-01,Auto,54.79044
+2019-01,Cargo,5.45899
+2019-01,Credit and surety,6.4826
+2019-01,Group life and credit life,44.0085
+2019-01,Housing,5.68575
+2019-01,Individual life,6.18958
+2019-01,Liability,2.79246
+2019-01,Other,2.80926
+2019-01,Property,22.76329
+2019-01,Rural,7.01252
+2019-02,Auto,54.79921
+2019-02,Cargo,5.44261
+2019-02,Credit and surety,6.51944
+2019-02,Group life and credit life,44.3986
+2019-02,Housing,5.68028
+2019-02,Individual life,6.29068
+2019-02,Liability,2.85427
+2019-02,Other,2.72375
+2019-02,Property,23.04014
+2019-02,Rural,7.10501
+2019-03,Auto,54.35025
+2019-03,Cargo,5.43388
+2019-03,Credit and surety,7.04962
+2019-03,Group life and credit life,44.48784
+2019-03,Housing,5.67627
+2019-03,Individual life,6.32605
+2019-03,Liability,2.8288
+2019-03,Other,2.92088
+2019-03,Property,23.03475
+2019-03,Rural,7.06554
+2019-04,Auto,54.19687
+2019-04,Cargo,5.52326
+2019-04,Credit and surety,7.09584
+2019-04,Group life and credit life,44.8429
+2019-04,Housing,5.66402
+2019-04,Individual life,6.3779
+2019-04,Liability,2.86164
+2019-04,Other,2.95759
+2019-04,Property,23.2982
+2019-04,Rural,7.0744
+2019-05,Auto,54.15089
+2019-05,Cargo,5.52099
+2019-05,Credit and surety,7.17445
+2019-05,Group life and credit life,45.16009
+2019-05,Housing,5.66045
+2019-05,Individual life,6.41397
+2019-05,Liability,2.89795
+2019-05,Other,2.99847
+2019-05,Property,23.42969
+2019-05,Rural,7.24761
+2019-06,Auto,53.76301
+2019-06,Cargo,5.51832
+2019-06,Credit and surety,7.08881
+2019-06,Group life and credit life,45.32861
+2019-06,Housing,5.67904
+2019-06,Individual life,6.44646
+2019-06,Liability,2.91316
+2019-06,Other,2.80125
+2019-06,Property,23.31231
+2019-06,Rural,7.27803
+2019-07,Auto,53.81129
+2019-07,Cargo,5.56066
+2019-07,Credit and surety,7.09781
+2019-07,Group life and credit life,45.82668
+2019-07,Housing,5.67505
+2019-07,Individual life,6.545
+2019-07,Liability,2.93859
+2019-07,Other,2.93208
+2019-07,Property,23.49641
+2019-07,Rural,7.41992
+2019-08,Auto,53.44991
+2019-08,Cargo,5.56913
+2019-08,Credit and surety,7.01704
+2019-08,Group life and credit life,45.92906
+2019-08,Housing,5.67046
+2019-08,Individual life,6.60776
+2019-08,Liability,2.93537
+2019-08,Other,2.96216
+2019-08,Property,23.73196
+2019-08,Rural,7.4585
+2019-09,Auto,53.58673
+2019-09,Cargo,5.57537
+2019-09,Credit and surety,6.63226
+2019-09,Group life and credit life,46.24546
+2019-09,Housing,5.69921
+2019-09,Individual life,6.64985
+2019-09,Liability,2.95798
+2019-09,Other,2.94533
+2019-09,Property,23.9191
+2019-09,Rural,7.56415
+2019-10,Auto,53.57498
+2019-10,Cargo,5.53342
+2019-10,Credit and surety,6.73824
+2019-10,Group life and credit life,46.58351
+2019-10,Housing,5.70988
+2019-10,Individual life,6.70867
+2019-10,Liability,3.02512
+2019-10,Other,2.87852
+2019-10,Property,24.04231
+2019-10,Rural,7.71445
+2019-11,Auto,53.39762
+2019-11,Cargo,5.52156
+2019-11,Credit and surety,6.77984
+2019-11,Group life and credit life,46.5543
+2019-11,Housing,5.72032
+2019-11,Individual life,6.73916
+2019-11,Liability,3.08462
+2019-11,Other,2.77838
+2019-11,Property,24.07858
+2019-11,Rural,7.81204
+2019-12,Auto,53.31447
+2019-12,Cargo,5.57697
+2019-12,Credit and surety,6.66626
+2019-12,Group life and credit life,46.61104
+2019-12,Housing,6.17761
+2019-12,Individual life,6.81027
+2019-12,Liability,3.11771
+2019-12,Other,2.65898
+2019-12,Property,24.04201
+2019-12,Rural,7.8432
+2020-01,Auto,53.19053
+2020-01,Cargo,5.57362
+2020-01,Credit and surety,6.59264
+2020-01,Group life and credit life,46.72544
+2020-01,Housing,6.19265
+2020-01,Individual life,6.85567
+2020-01,Liability,3.19981
+2020-01,Other,2.73946
+2020-01,Property,24.14995
+2020-01,Rural,7.94601
+2020-02,Auto,52.76688
+2020-02,Cargo,5.55309
+2020-02,Credit and surety,6.65761
+2020-02,Group life and credit life,46.52338
+2020-02,Housing,6.20794
+2020-02,Individual life,6.8173
+2020-02,Liability,3.1894
+2020-02,Other,3.07946
+2020-02,Property,24.13536
+2020-02,Rural,7.94321
+2020-03,Auto,52.79008
+2020-03,Cargo,5.5131
+2020-03,Credit and surety,6.26249
+2020-03,Group life and credit life,46.73205
+2020-03,Housing,6.22495
+2020-03,Individual life,6.90514
+2020-03,Liability,3.28659
+2020-03,Other,2.96155
+2020-03,Property,24.15837
+2020-03,Rural,8.29417
+2020-04,Auto,51.98848
+2020-04,Cargo,5.44962
+2020-04,Credit and surety,6.36686
+2020-04,Group life and credit life,46.27878
+2020-04,Housing,6.25289
+2020-04,Individual life,6.83273
+2020-04,Liability,3.32175
+2020-04,Other,3.01738
+2020-04,Property,24.1403
+2020-04,Rural,8.44942
+2020-05,Auto,51.08422
+2020-05,Cargo,5.38585
+2020-05,Credit and surety,6.55648
+2020-05,Group life and credit life,45.66316
+2020-05,Housing,6.27154
+2020-05,Individual life,6.72582
+2020-05,Liability,3.32453
+2020-05,Other,3.01873
+2020-05,Property,23.54408
+2020-05,Rural,8.51784
+2020-06,Auto,51.10083
+2020-06,Cargo,5.33352
+2020-06,Credit and surety,6.55597
+2020-06,Group life and credit life,45.44699
+2020-06,Housing,6.27644
+2020-06,Individual life,6.71332
+2020-06,Liability,3.35191
+2020-06,Other,3.998
+2020-06,Property,23.87817
+2020-06,Rural,8.6111
+2020-07,Auto,50.87641
+2020-07,Cargo,5.27683
+2020-07,Credit and surety,6.70091
+2020-07,Group life and credit life,45.76366
+2020-07,Housing,6.31815
+2020-07,Individual life,6.68888
+2020-07,Liability,3.40743
+2020-07,Other,3.76721
+2020-07,Property,23.99479
+2020-07,Rural,8.76885
+2020-08,Auto,50.59077
+2020-08,Cargo,5.17514
+2020-08,Credit and surety,6.70758
+2020-08,Group life and credit life,45.83954
+2020-08,Housing,6.34794
+2020-08,Individual life,6.64934
+2020-08,Liability,3.41417
+2020-08,Other,3.87271
+2020-08,Property,24.08583
+2020-08,Rural,9.08257
+2020-09,Auto,50.64378
+2020-09,Cargo,5.1741
+2020-09,Credit and surety,7.25279
+2020-09,Group life and credit life,46.55578
+2020-09,Housing,6.38147
+2020-09,Individual life,6.67883
+2020-09,Liability,3.53939
+2020-09,Other,3.85635
+2020-09,Property,24.18205
+2020-09,Rural,9.40243
+2020-10,Auto,50.48497
+2020-10,Cargo,5.23719
+2020-10,Credit and surety,7.35998
+2020-10,Group life and credit life,46.79457
+2020-10,Housing,6.40925
+2020-10,Individual life,6.59316
+2020-10,Liability,3.56022
+2020-10,Other,3.91781
+2020-10,Property,24.62366
+2020-10,Rural,9.6352
+2020-11,Auto,50.47311
+2020-11,Cargo,5.2463
+2020-11,Credit and surety,7.42324
+2020-11,Group life and credit life,47.21767
+2020-11,Housing,6.43576
+2020-11,Individual life,6.59475
+2020-11,Liability,3.59381
+2020-11,Other,4.00062
+2020-11,Property,24.82256
+2020-11,Rural,9.84095
+2020-12,Auto,50.57154
+2020-12,Cargo,5.18182
+2020-12,Credit and surety,7.6112
+2020-12,Group life and credit life,47.39114
+2020-12,Housing,6.45881
+2020-12,Individual life,6.6027
+2020-12,Liability,3.70522
+2020-12,Other,4.07115
+2020-12,Property,24.95049
+2020-12,Rural,9.85698
+2021-01,Auto,50.20392
+2021-01,Cargo,5.24677
+2021-01,Credit and surety,7.71203
+2021-01,Group life and credit life,47.30527
+2021-01,Housing,6.49145
+2021-01,Individual life,6.58434
+2021-01,Liability,3.80103
+2021-01,Other,4.35313
+2021-01,Property,25.16773
+2021-01,Rural,9.94623
+2021-02,Auto,50.2814
+2021-02,Cargo,5.29894
+2021-02,Credit and surety,7.78234
+2021-02,Group life and credit life,47.32233
+2021-02,Housing,6.51869
+2021-02,Individual life,6.62077
+2021-02,Liability,3.92617
+2021-02,Other,4.15756
+2021-02,Property,25.59447
+2021-02,Rural,10.10446
+2021-03,Auto,50.27186
+2021-03,Cargo,5.37265
+2021-03,Credit and surety,7.73895
+2021-03,Group life and credit life,47.48028
+2021-03,Housing,6.54939
+2021-03,Individual life,6.59861
+2021-03,Liability,3.97197
+2021-03,Other,4.36675
+2021-03,Property,25.61107
+2021-03,Rural,10.39513
+2021-04,Auto,50.31224
+2021-04,Cargo,5.45811
+2021-04,Credit and surety,7.6257
+2021-04,Group life and credit life,47.95178
+2021-04,Housing,6.57829
+2021-04,Individual life,6.6579
+2021-04,Liability,4.04319
+2021-04,Other,4.4491
+2021-04,Property,25.48053
+2021-04,Rural,10.70761
+2021-05,Auto,50.5292
+2021-05,Cargo,5.59719
+2021-05,Credit and surety,7.47345
+2021-05,Group life and credit life,48.5896
+2021-05,Housing,6.6074
+2021-05,Individual life,6.77567
+2021-05,Liability,4.11268
+2021-05,Other,4.469
+2021-05,Property,26.22952
+2021-05,Rural,10.87807
+2021-06,Auto,50.64035
+2021-06,Cargo,5.78004
+2021-06,Credit and surety,7.66636
+2021-06,Group life and credit life,49.01688
+2021-06,Housing,6.63742
+2021-06,Individual life,6.88372
+2021-06,Liability,4.19532
+2021-06,Other,4.30496
+2021-06,Property,26.52006
+2021-06,Rural,11.1036
+2021-07,Auto,50.48733
+2021-07,Cargo,5.82753
+2021-07,Credit and surety,7.49718
+2021-07,Group life and credit life,48.81334
+2021-07,Housing,6.64477
+2021-07,Individual life,6.89842
+2021-07,Liability,4.22473
+2021-07,Other,4.26888
+2021-07,Property,26.59658
+2021-07,Rural,11.41504
+2021-08,Auto,50.58342
+2021-08,Cargo,5.92118
+2021-08,Credit and surety,7.58657
+2021-08,Group life and credit life,49.10392
+2021-08,Housing,6.65954
+2021-08,Individual life,6.98819
+2021-08,Liability,4.3012
+2021-08,Other,4.33869
+2021-08,Property,26.52443
+2021-08,Rural,11.95924
+2021-09,Auto,50.4243
+2021-09,Cargo,5.91816
+2021-09,Credit and surety,7.45437
+2021-09,Group life and credit life,48.6145
+2021-09,Housing,6.67182
+2021-09,Individual life,7.02839
+2021-09,Liability,4.25372
+2021-09,Other,4.53497
+2021-09,Property,26.62813
+2021-09,Rural,12.38564
+2021-10,Auto,50.22121
+2021-10,Cargo,5.8963
+2021-10,Credit and surety,7.25845
+2021-10,Group life and credit life,48.23751
+2021-10,Housing,6.68413
+2021-10,Individual life,7.0543
+2021-10,Liability,4.2666
+2021-10,Other,4.53838
+2021-10,Property,26.29409
+2021-10,Rural,12.49255
+2021-11,Auto,50.4643
+2021-11,Cargo,5.92413
+2021-11,Credit and surety,7.38964
+2021-11,Group life and credit life,47.95308
+2021-11,Housing,6.70042
+2021-11,Individual life,7.12708
+2021-11,Liability,4.2764
+2021-11,Other,4.56937
+2021-11,Property,26.20846
+2021-11,Rural,12.47133
+2021-12,Auto,50.71406
+2021-12,Cargo,6.1103
+2021-12,Credit and surety,7.43796
+2021-12,Group life and credit life,47.87105
+2021-12,Housing,6.72531
+2021-12,Individual life,7.1702
+2021-12,Liability,4.34002
+2021-12,Other,4.71399
+2021-12,Property,26.32496
+2021-12,Rural,12.71492
+2022-01,Auto,51.03687
+2022-01,Cargo,6.1264
+2022-01,Credit and surety,7.51979
+2022-01,Group life and credit life,47.65181
+2022-01,Housing,6.73703
+2022-01,Individual life,7.21902
+2022-01,Liability,4.26384
+2022-01,Other,4.48165
+2022-01,Property,26.60003
+2022-01,Rural,13.18611
+2022-02,Auto,51.45191
+2022-02,Cargo,6.18606
+2022-02,Credit and surety,7.62615
+2022-02,Group life and credit life,47.57442
+2022-02,Housing,6.75225
+2022-02,Individual life,7.27392
+2022-02,Liability,4.31551
+2022-02,Other,4.77883
+2022-02,Property,26.53423
+2022-02,Rural,13.6989
+2022-03,Auto,52.05088
+2022-03,Cargo,6.26961
+2022-03,Credit and surety,7.58368
+2022-03,Group life and credit life,47.3441
+2022-03,Housing,6.75628
+2022-03,Individual life,7.35304
+2022-03,Liability,4.28131
+2022-03,Other,4.58479
+2022-03,Property,26.86062
+2022-03,Rural,13.55993
+2022-04,Auto,52.77253
+2022-04,Cargo,6.34663
+2022-04,Credit and surety,7.65333
+2022-04,Group life and credit life,47.22828
+2022-04,Housing,6.76884
+2022-04,Individual life,7.38253
+2022-04,Liability,4.24975
+2022-04,Other,4.52435
+2022-04,Property,27.06932
+2022-04,Rural,13.48185
+2022-05,Auto,53.85712
+2022-05,Cargo,6.3281
+2022-05,Credit and surety,7.7008
+2022-05,Group life and credit life,47.19563
+2022-05,Housing,6.76683
+2022-05,Individual life,7.49022
+2022-05,Liability,4.26272
+2022-05,Other,4.57973
+2022-05,Property,27.42086
+2022-05,Rural,13.56619
+2022-06,Auto,54.84362
+2022-06,Cargo,6.41559
+2022-06,Credit and surety,7.66115
+2022-06,Group life and credit life,47.02496
+2022-06,Housing,6.75844
+2022-06,Individual life,7.55086
+2022-06,Liability,4.25347
+2022-06,Other,4.66694
+2022-06,Property,27.53238
+2022-06,Rural,14.07762
+2022-07,Auto,55.84658
+2022-07,Cargo,6.56258
+2022-07,Credit and surety,7.75322
+2022-07,Group life and credit life,46.76711
+2022-07,Housing,6.77537
+2022-07,Individual life,7.62433
+2022-07,Liability,4.28762
+2022-07,Other,4.60122
+2022-07,Property,27.50801
+2022-07,Rural,14.59324
+2022-08,Auto,57.32376
+2022-08,Cargo,6.6044
+2022-08,Credit and surety,7.77291
+2022-08,Group life and credit life,46.98636
+2022-08,Housing,6.80115
+2022-08,Individual life,7.71225
+2022-08,Liability,4.3827
+2022-08,Other,4.56243
+2022-08,Property,27.75342
+2022-08,Rural,15.14856
+2022-09,Auto,58.6792
+2022-09,Cargo,6.6686
+2022-09,Credit and surety,7.8917
+2022-09,Group life and credit life,47.31007
+2022-09,Housing,6.82776
+2022-09,Individual life,7.80378
+2022-09,Liability,4.36101
+2022-09,Other,4.57775
+2022-09,Property,28.08103
+2022-09,Rural,15.60153
+2022-10,Auto,59.73882
+2022-10,Cargo,6.79192
+2022-10,Credit and surety,8.13017
+2022-10,Group life and credit life,47.56049
+2022-10,Housing,6.86711
+2022-10,Individual life,7.92358
+2022-10,Liability,4.39204
+2022-10,Other,4.88009
+2022-10,Property,28.22574
+2022-10,Rural,15.8894
+2022-11,Auto,60.66006
+2022-11,Cargo,6.85446
+2022-11,Credit and surety,8.00853
+2022-11,Group life and credit life,47.61786
+2022-11,Housing,6.90327
+2022-11,Individual life,8.06445
+2022-11,Liability,4.44441
+2022-11,Other,5.07064
+2022-11,Property,28.45046
+2022-11,Rural,16.05968
+2022-12,Auto,61.69932
+2022-12,Cargo,6.97421
+2022-12,Credit and surety,7.90861
+2022-12,Group life and credit life,47.51846
+2022-12,Housing,6.87197
+2022-12,Individual life,8.15309
+2022-12,Liability,4.52123
+2022-12,Other,5.07537
+2022-12,Property,28.611
+2022-12,Rural,16.24501
+2023-01,Auto,62.62735
+2023-01,Cargo,6.90933
+2023-01,Credit and surety,8.02864
+2023-01,Group life and credit life,47.88517
+2023-01,Housing,6.902
+2023-01,Individual life,8.26545
+2023-01,Liability,4.5575
+2023-01,Other,5.14004
+2023-01,Property,28.71568
+2023-01,Rural,16.54681
+2023-02,Auto,63.25745
+2023-02,Cargo,6.94224
+2023-02,Credit and surety,8.04381
+2023-02,Group life and credit life,48.04263
+2023-02,Housing,6.94589
+2023-02,Individual life,8.29856
+2023-02,Liability,4.46763
+2023-02,Other,4.83095
+2023-02,Property,28.75235
+2023-02,Rural,16.63681
+2023-03,Auto,64.18357
+2023-03,Cargo,6.95323
+2023-03,Credit and surety,8.14819
+2023-03,Group life and credit life,48.11509
+2023-03,Housing,6.99247
+2023-03,Individual life,8.36372
+2023-03,Liability,4.56261
+2023-03,Other,5.16563
+2023-03,Property,29.01108
+2023-03,Rural,16.706
+2023-04,Auto,64.53295
+2023-04,Cargo,6.95266
+2023-04,Credit and surety,8.30628
+2023-04,Group life and credit life,47.85006
+2023-04,Housing,7.03587
+2023-04,Individual life,8.43166
+2023-04,Liability,4.60083
+2023-04,Other,5.1035
+2023-04,Property,29.2607
+2023-04,Rural,16.65765
+2023-05,Auto,65.03042
+2023-05,Cargo,6.99909
+2023-05,Credit and surety,8.39882
+2023-05,Group life and credit life,47.72728
+2023-05,Housing,7.09203
+2023-05,Individual life,8.5291
+2023-05,Liability,4.64261
+2023-05,Other,5.09343
+2023-05,Property,29.46526
+2023-05,Rural,16.80938
+2023-06,Auto,65.38524
+2023-06,Cargo,6.98293
+2023-06,Credit and surety,8.43895
+2023-06,Group life and credit life,47.6662
+2023-06,Housing,7.15441
+2023-06,Individual life,8.61881
+2023-06,Liability,4.69813
+2023-06,Other,5.02607
+2023-06,Property,29.83694
+2023-06,Rural,16.63181
+2023-07,Auto,65.61246
+2023-07,Cargo,6.85498
+2023-07,Credit and surety,8.5738
+2023-07,Group life and credit life,47.51134
+2023-07,Housing,7.19883
+2023-07,Individual life,8.61119
+2023-07,Liability,4.67848
+2023-07,Other,5.01572
+2023-07,Property,30.2511
+2023-07,Rural,16.70903
+2023-08,Auto,65.57689
+2023-08,Cargo,6.8048
+2023-08,Credit and surety,8.64475
+2023-08,Group life and credit life,47.41643
+2023-08,Housing,7.23471
+2023-08,Individual life,8.6123
+2023-08,Liability,4.62267
+2023-08,Other,5.10911
+2023-08,Property,30.54852
+2023-08,Rural,16.54269
+2023-09,Auto,65.19952
+2023-09,Cargo,6.80384
+2023-09,Credit and surety,8.78484
+2023-09,Group life and credit life,47.19337
+2023-09,Housing,7.27246
+2023-09,Individual life,8.64012
+2023-09,Liability,4.67566
+2023-09,Other,5.08203
+2023-09,Property,30.69566
+2023-09,Rural,16.25726
+2023-10,Auto,65.20603
+2023-10,Cargo,6.70362
+2023-10,Credit and surety,8.72725
+2023-10,Group life and credit life,47.30475
+2023-10,Housing,7.30892
+2023-10,Individual life,8.68943
+2023-10,Liability,4.66256
+2023-10,Other,4.93337
+2023-10,Property,31.11105
+2023-10,Rural,16.18253
+2023-11,Auto,65.01507
+2023-11,Cargo,6.71903
+2023-11,Credit and surety,8.85623
+2023-11,Group life and credit life,47.53431
+2023-11,Housing,7.34341
+2023-11,Individual life,8.61633
+2023-11,Liability,4.68693
+2023-11,Other,4.90004
+2023-11,Property,31.43302
+2023-11,Rural,16.20394
+2023-12,Auto,64.59728
+2023-12,Cargo,6.70739
+2023-12,Credit and surety,9.0534
+2023-12,Group life and credit life,47.75617
+2023-12,Housing,7.44908
+2023-12,Individual life,8.63564
+2023-12,Liability,4.59544
+2023-12,Other,5.40781
+2023-12,Property,31.63515
+2023-12,Rural,16.14702
+2024-01,Auto,64.6193
+2024-01,Cargo,6.69761
+2024-01,Credit and surety,9.12098
+2024-01,Group life and credit life,48.06421
+2024-01,Housing,7.49051
+2024-01,Individual life,8.66577
+2024-01,Liability,4.58493
+2024-01,Other,5.44388
+2024-01,Property,31.66985
+2024-01,Rural,16.06712
+2024-02,Auto,64.60464
+2024-02,Cargo,6.67647
+2024-02,Credit and surety,9.24352
+2024-02,Group life and credit life,48.42937
+2024-02,Housing,7.52266
+2024-02,Individual life,8.74464
+2024-02,Liability,4.65865
+2024-02,Other,6.0533
+2024-02,Property,32.09515
+2024-02,Rural,16.06175
+2024-03,Auto,63.94597
+2024-03,Cargo,6.74245
+2024-03,Credit and surety,9.30324
+2024-03,Group life and credit life,48.70731
+2024-03,Housing,7.55946
+2024-03,Individual life,8.79043
+2024-03,Liability,4.63974
+2024-03,Other,5.84625
+2024-03,Property,32.16052
+2024-03,Rural,16.22075
+2024-04,Auto,64.35562
+2024-04,Cargo,6.72596
+2024-04,Credit and surety,9.33155
+2024-04,Group life and credit life,49.45839
+2024-04,Housing,7.5998
+2024-04,Individual life,8.89866
+2024-04,Liability,4.64469
+2024-04,Other,6.03074
+2024-04,Property,32.65594
+2024-04,Rural,16.3919
+2024-05,Auto,64.1276
+2024-05,Cargo,6.72122
+2024-05,Credit and surety,9.53808
+2024-05,Group life and credit life,49.71405
+2024-05,Housing,7.62937
+2024-05,Individual life,8.97404
+2024-05,Liability,4.67712
+2024-05,Other,6.1984
+2024-05,Property,32.88966
+2024-05,Rural,16.19595
+2024-06,Auto,63.70132
+2024-06,Cargo,6.75708
+2024-06,Credit and surety,9.58116
+2024-06,Group life and credit life,50.0302
+2024-06,Housing,7.6687
+2024-06,Individual life,8.99727
+2024-06,Liability,4.7007
+2024-06,Other,6.23522
+2024-06,Property,32.89496
+2024-06,Rural,15.90544
+2024-07,Auto,63.86558
+2024-07,Cargo,6.86443
+2024-07,Credit and surety,9.56201
+2024-07,Group life and credit life,50.78562
+2024-07,Housing,7.71048
+2024-07,Individual life,9.18705
+2024-07,Liability,4.83555
+2024-07,Other,6.48996
+2024-07,Property,33.63628
+2024-07,Rural,15.64176
+2024-08,Auto,63.67188
+2024-08,Cargo,6.90624
+2024-08,Credit and surety,9.70877
+2024-08,Group life and credit life,50.84078
+2024-08,Housing,7.76261
+2024-08,Individual life,9.26535
+2024-08,Liability,4.84256
+2024-08,Other,6.50272
+2024-08,Property,33.69421
+2024-08,Rural,15.35457
+2024-09,Auto,63.67218
+2024-09,Cargo,6.88434
+2024-09,Credit and surety,9.60285
+2024-09,Group life and credit life,51.1487
+2024-09,Housing,7.81094
+2024-09,Individual life,9.40057
+2024-09,Liability,4.89161
+2024-09,Other,6.62179
+2024-09,Property,33.86388
+2024-09,Rural,15.3007
+2024-10,Auto,63.91189
+2024-10,Cargo,6.97163
+2024-10,Credit and surety,9.74398
+2024-10,Group life and credit life,51.41127
+2024-10,Housing,7.85221
+2024-10,Individual life,9.49344
+2024-10,Liability,4.90197
+2024-10,Other,6.63541
+2024-10,Property,34.2092
+2024-10,Rural,15.52847
+2024-11,Auto,63.84465
+2024-11,Cargo,7.0063
+2024-11,Credit and surety,9.83129
+2024-11,Group life and credit life,51.53459
+2024-11,Housing,7.89663
+2024-11,Individual life,9.62279
+2024-11,Liability,4.89586
+2024-11,Other,6.60731
+2024-11,Property,34.40543
+2024-11,Rural,15.64372
+2024-12,Auto,63.89472
+2024-12,Cargo,6.78057
+2024-12,Credit and surety,9.92687
+2024-12,Group life and credit life,51.4878
+2024-12,Housing,7.93666
+2024-12,Individual life,9.74038
+2024-12,Liability,4.92415
+2024-12,Other,6.24914
+2024-12,Property,35.0516
+2024-12,Rural,15.69181
+2025-01,Auto,63.97426
+2025-01,Cargo,6.80814
+2025-01,Credit and surety,9.95753
+2025-01,Group life and credit life,51.40226
+2025-01,Housing,7.98193
+2025-01,Individual life,9.90188
+2025-01,Liability,4.95562
+2025-01,Other,6.56498
+2025-01,Property,35.46106
+2025-01,Rural,15.7391
+2025-02,Auto,64.12273
+2025-02,Cargo,6.93995
+2025-02,Credit and surety,10.07024
+2025-02,Group life and credit life,51.43864
+2025-02,Housing,8.03295
+2025-02,Individual life,10.05357
+2025-02,Liability,4.86008
+2025-02,Other,6.11272
+2025-02,Property,35.51268
+2025-02,Rural,15.75727
+2025-03,Auto,64.14308
+2025-03,Cargo,6.86862
+2025-03,Credit and surety,10.12766
+2025-03,Group life and credit life,51.28539
+2025-03,Housing,8.0817
+2025-03,Individual life,10.16525
+2025-03,Liability,4.79996
+2025-03,Other,6.05367
+2025-03,Property,35.88203
+2025-03,Rural,15.55608
+2025-04,Auto,64.08612
+2025-04,Cargo,6.95839
+2025-04,Credit and surety,10.22732
+2025-04,Group life and credit life,51.25564
+2025-04,Housing,8.12206
+2025-04,Individual life,10.46351
+2025-04,Liability,4.82982
+2025-04,Other,6.23075
+2025-04,Property,36.32104
+2025-04,Rural,15.39654
+2025-05,Auto,64.06224
+2025-05,Cargo,6.93868
+2025-05,Credit and surety,10.13874
+2025-05,Group life and credit life,51.16966
+2025-05,Housing,8.16889
+2025-05,Individual life,10.54384
+2025-05,Liability,4.82594
+2025-05,Other,6.148
+2025-05,Property,36.45051
+2025-05,Rural,15.26876
+2025-06,Auto,64.10095
+2025-06,Cargo,7.01985
+2025-06,Credit and surety,10.41595
+2025-06,Group life and credit life,50.96113
+2025-06,Housing,8.21712
+2025-06,Individual life,10.66277
+2025-06,Liability,4.83631
+2025-06,Other,5.94257
+2025-06,Property,36.58878
+2025-06,Rural,15.22715
+2025-07,Auto,64.13278
+2025-07,Cargo,6.90755
+2025-07,Credit and surety,10.62562
+2025-07,Group life and credit life,50.77438
+2025-07,Housing,8.25922
+2025-07,Individual life,10.82175
+2025-07,Liability,4.82092
+2025-07,Other,5.86866
+2025-07,Property,36.56846
+2025-07,Rural,15.01411
+2025-08,Auto,63.96226
+2025-08,Cargo,6.86205
+2025-08,Credit and surety,10.5906
+2025-08,Group life and credit life,50.71802
+2025-08,Housing,8.29461
+2025-08,Individual life,11.0315
+2025-08,Liability,4.8284
+2025-08,Other,5.94064
+2025-08,Property,36.59852
+2025-08,Rural,14.5218
+2025-09,Auto,64.30056
+2025-09,Cargo,6.95563
+2025-09,Credit and surety,10.75101
+2025-09,Group life and credit life,50.88085
+2025-09,Housing,8.33044
+2025-09,Individual life,11.24173
+2025-09,Liability,4.82993
+2025-09,Other,5.84736
+2025-09,Property,36.76122
+2025-09,Rural,14.19152
+2025-10,Auto,64.57235
+2025-10,Cargo,6.91542
+2025-10,Credit and surety,10.92571
+2025-10,Group life and credit life,50.84585
+2025-10,Housing,8.37232
+2025-10,Individual life,11.35713
+2025-10,Liability,4.84111
+2025-10,Other,5.78902
+2025-10,Property,37.11954
+2025-10,Rural,13.83176
+2025-11,Auto,64.60324
+2025-11,Cargo,6.84568
+2025-11,Credit and surety,11.0303
+2025-11,Group life and credit life,50.81536
+2025-11,Housing,8.42255
+2025-11,Individual life,11.39106
+2025-11,Liability,4.85336
+2025-11,Other,5.75585
+2025-11,Property,37.28586
+2025-11,Rural,13.55773
+2025-12,Auto,64.96284
+2025-12,Cargo,6.97762
+2025-12,Credit and surety,11.2164
+2025-12,Group life and credit life,50.75686
+2025-12,Housing,8.45993
+2025-12,Individual life,11.53237
+2025-12,Liability,4.76445
+2025-12,Other,6.09077
+2025-12,Property,37.64294
+2025-12,Rural,13.63692
+2026-01,Auto,64.83097
+2026-01,Cargo,6.92484
+2026-01,Credit and surety,11.35824
+2026-01,Group life and credit life,50.91806
+2026-01,Housing,8.50982
+2026-01,Individual life,11.63399
+2026-01,Liability,4.65298
+2026-01,Other,5.69363
+2026-01,Property,37.53163
+2026-01,Rural,13.42112
+2026-02,Auto,64.73757
+2026-02,Cargo,6.76115
+2026-02,Credit and surety,11.35991
+2026-02,Group life and credit life,51.02238
+2026-02,Housing,8.55461
+2026-02,Individual life,11.7091
+2026-02,Liability,4.66676
+2026-02,Other,5.58655
+2026-02,Property,37.55892
+2026-02,Rural,13.33867
+2026-03,Auto,65.24906
+2026-03,Cargo,6.72749
+2026-03,Credit and surety,11.6134
+2026-03,Group life and credit life,51.38495
+2026-03,Housing,8.59848
+2026-03,Individual life,11.91665
+2026-03,Liability,4.70213
+2026-03,Other,5.73602
+2026-03,Property,37.67054
+2026-03,Rural,13.39962
+2026-04,Auto,65.41523
+2026-04,Cargo,6.61647
+2026-04,Credit and surety,11.97417
+2026-04,Group life and credit life,51.44523
+2026-04,Housing,8.64967
+2026-04,Individual life,11.86932
+2026-04,Liability,4.65377
+2026-04,Other,5.45289
+2026-04,Property,37.51087
+2026-04,Rural,13.29446
+2026-05,Auto,65.3331
+2026-05,Cargo,6.64183
+2026-05,Credit and surety,12.09252
+2026-05,Group life and credit life,51.75877
+2026-05,Housing,8.69547
+2026-05,Individual life,11.90687
+2026-05,Liability,4.61404
+2026-05,Other,5.3633
+2026-05,Property,37.67132
+2026-05,Rural,13.13308
+2026-06,Auto,65.5238
+2026-06,Cargo,6.43872
+2026-06,Credit and surety,12.25042
+2026-06,Group life and credit life,52.20106
+2026-06,Housing,8.73792
+2026-06,Individual life,11.99609
+2026-06,Liability,4.64619
+2026-06,Other,5.18512
+2026-06,Property,37.52577
+2026-06,Rural,13.13849
+2026-07,Auto,65.60711
+2026-07,Cargo,6.55976
+2026-07,Credit and surety,12.25478
+2026-07,Group life and credit life,52.13529
+2026-07,Housing,8.78941
+2026-07,Individual life,11.97217
+2026-07,Liability,4.61461
+2026-07,Other,5.05466
+2026-07,Property,37.65732
+2026-07,Rural,12.68726
+2026-08,Auto,65.77728
+2026-08,Cargo,6.63528
+2026-08,Credit and surety,12.35053
+2026-08,Group life and credit life,52.35008
+2026-08,Housing,8.84586
+2026-08,Individual life,11.98428
+2026-08,Liability,4.67201
+2026-08,Other,4.93052
+2026-08,Property,38.00875
+2026-08,Rural,12.41884
+2026-09,Auto,65.83084
+2026-09,Cargo,6.60086
+2026-09,Credit and surety,12.43899
+2026-09,Group life and credit life,51.8463
+2026-09,Housing,8.90497
+2026-09,Individual life,11.91112
+2026-09,Liability,4.60208
+2026-09,Other,4.81532
+2026-09,Property,38.04197
+2026-09,Rural,12.3267
+2026-10,Auto,65.53242
+2026-10,Cargo,6.59246
+2026-10,Credit and surety,12.41807
+2026-10,Group life and credit life,51.58638
+2026-10,Housing,8.95826
+2026-10,Individual life,11.87524
+2026-10,Liability,4.58785
+2026-10,Other,4.78477
+2026-10,Property,37.73651
+2026-10,Rural,11.96258

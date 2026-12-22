@@ -1,0 +1,48 @@
+{
+  "last_month": "2026-10",
+  "market": {
+    "premium": 212165903738.65,
+    "real_growth_1y": 0.0068,
+    "real_growth_3y": 0.0246,
+    "loss_ratio": 0.4068
+  },
+  "auto": {
+    "earned": 62412438313.01,
+    "loss_ratio": 0.6144,
+    "margin": 10389404790.63,
+    "plus_3pp": {
+      "margin": 10389404790.63,
+      "lost": 1872373149.3903,
+      "share_lost": 0.1802
+    }
+  },
+  "target": {
+    "insurer": "Mapfre",
+    "premium": 3457651829.75,
+    "earned": 3316179913.76,
+    "share": 0.0537,
+    "share_3y": 0.0618,
+    "share_change_pp": -0.8056,
+    "loss_ratio": 0.4982,
+    "loss_ratio_3y": 0.6017,
+    "commission_ratio": 0.308,
+    "margin": 642762105.93,
+    "margin_3y": 608133483.97,
+    "commission_ratio_3y": 0.2214,
+    "plus_3pp": {
+      "margin": 642762105.93,
+      "lost": 99485397.4128,
+      "share_lost": 0.1548
+    }
+  },
+  "rest_of_market": {
+    "loss_ratio": 0.6209,
+    "commission_ratio": 0.2141,
+    "margin_ratio": 0.1649
+  },
+  "commission": {
+    "gap_pp": 9.3806,
+    "one_point": 33161799.1376,
+    "half_the_gap": 155539408.685
+  }
+}
