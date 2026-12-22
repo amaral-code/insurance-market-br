@@ -1,0 +1,20 @@
+/// Folder or web address with the CSV files. Use a local folder ending in \ to work offline.
+expression DataSource = "https://raw.githubusercontent.com/amaral-code/insurance-market-br/main/powerbi/data/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: e9e017b3-34ca-5b17-b560-1856d37d9c6b
+
+	annotation PBI_ResultType = Text
+
+expression ReadCsv =
+		(name as text) as table =>
+		let
+		    File =
+		        if Text.StartsWith(DataSource, "http")
+		        then Web.Contents(DataSource, [RelativePath = name & ".csv"])
+		        else File.Contents(DataSource & name & ".csv"),
+		    Csv = Csv.Document(File, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv])
+		in
+		    Table.PromoteHeaders(Csv, [PromoteAllScalars = true])
+	lineageTag: 24ec65aa-8725-5c3a-aa4e-f69152648338
+
+	annotation PBI_ResultType = Function
+

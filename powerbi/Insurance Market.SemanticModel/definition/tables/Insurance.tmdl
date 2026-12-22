@@ -1,0 +1,65 @@
+table Insurance
+	lineageTag: 39bd4f27-b1cf-5dd4-a43d-c9fc589848ca
+
+	column Month
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: e82ecb7e-2f1a-5a81-9e9e-69a6a96d7e9c
+		summarizeBy: none
+		sourceColumn: Month
+
+	column Insurer
+		dataType: string
+		lineageTag: a2bf56c4-333c-5023-b254-54795a8c3e92
+		summarizeBy: none
+		sourceColumn: Insurer
+
+	column Line
+		dataType: string
+		lineageTag: 8d6a25c4-a3b5-51b4-abc2-cca545dec48d
+		summarizeBy: none
+		sourceColumn: Line
+
+	column Written
+		dataType: int64
+		isHidden
+		lineageTag: 5b20050e-172c-5b9f-99a2-7404ce523bdc
+		summarizeBy: none
+		sourceColumn: Written
+
+	column Earned
+		dataType: int64
+		isHidden
+		lineageTag: 680e43ea-01b8-554c-abdc-8a1e16c0514c
+		summarizeBy: none
+		sourceColumn: Earned
+
+	column Claims
+		dataType: int64
+		isHidden
+		lineageTag: 93b4837c-ad73-54d2-b3ea-2a2a1971bc64
+		summarizeBy: none
+		sourceColumn: Claims
+
+	column Commission
+		dataType: int64
+		isHidden
+		lineageTag: 76dff2a4-10c5-5aff-af9d-22aaa86cb28f
+		summarizeBy: none
+		sourceColumn: Commission
+
+	column 'Written real'
+		dataType: int64
+		isHidden
+		lineageTag: 92cd98d1-0d8a-5f34-96cf-e6ad645797b4
+		summarizeBy: none
+		sourceColumn: Written real
+
+	partition Insurance = m
+		mode: import
+		source =
+				let
+				    Csv = ReadCsv("Insurance"),
+				    Typed = Table.TransformColumnTypes(Csv, {{"Month", type date}, {"Insurer", type text}, {"Line", type text}, {"Written", Int64.Type}, {"Earned", Int64.Type}, {"Claims", Int64.Type}, {"Commission", Int64.Type}, {"Written real", Int64.Type}}, "en-US")
+				in
+				    Typed

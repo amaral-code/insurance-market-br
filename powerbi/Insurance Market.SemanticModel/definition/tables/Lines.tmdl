@@ -1,0 +1,17 @@
+table Lines
+	lineageTag: 992a5ae2-010d-5d42-af69-7b313c75de43
+
+	column Line
+		dataType: string
+		lineageTag: f1e822f6-5dc4-541e-888c-511f78cdeecd
+		summarizeBy: none
+		sourceColumn: Line
+
+	partition Lines = m
+		mode: import
+		source =
+				let
+				    Csv = ReadCsv("Lines"),
+				    Typed = Table.TransformColumnTypes(Csv, {{"Line", type text}}, "en-US")
+				in
+				    Typed

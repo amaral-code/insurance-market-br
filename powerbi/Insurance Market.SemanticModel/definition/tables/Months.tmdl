@@ -1,0 +1,30 @@
+table Months
+	lineageTag: 3827691b-122b-54e0-8f06-27ff0eae557c
+
+	column Month
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: 6bf4b267-2e91-5dad-8e5e-6cb7566c243f
+		summarizeBy: none
+		sourceColumn: Month
+
+	column Year
+		dataType: int64
+		lineageTag: d0f8047d-c80d-516f-ba7c-380636fa5ecf
+		summarizeBy: none
+		sourceColumn: Year
+
+	column 'Years ago'
+		dataType: int64
+		lineageTag: 82277b79-fc2d-5482-b372-59143b75ebb8
+		summarizeBy: none
+		sourceColumn: Years ago
+
+	partition Months = m
+		mode: import
+		source =
+				let
+				    Csv = ReadCsv("Months"),
+				    Typed = Table.TransformColumnTypes(Csv, {{"Month", type date}, {"Year", Int64.Type}, {"Years ago", Int64.Type}}, "en-US")
+				in
+				    Typed

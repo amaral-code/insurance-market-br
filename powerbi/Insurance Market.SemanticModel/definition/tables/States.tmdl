@@ -1,0 +1,44 @@
+table States
+	lineageTag: 32a5785a-7da9-5b09-92e2-ebf4fe059b67
+
+	column Month
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 379a6bbe-1a0d-58ba-952e-3a2e354f3228
+		summarizeBy: none
+		sourceColumn: Month
+
+	column State
+		dataType: string
+		lineageTag: d57bef8c-78fa-5a1b-ae32-85ad6314c423
+		summarizeBy: none
+		sourceColumn: State
+
+	column Line
+		dataType: string
+		lineageTag: a7a5c10c-1d57-55ca-8a68-898a08024381
+		summarizeBy: none
+		sourceColumn: Line
+
+	column Written
+		dataType: int64
+		isHidden
+		lineageTag: b66fdd0d-d0c4-5a1c-9641-58665361dc9a
+		summarizeBy: none
+		sourceColumn: Written
+
+	column 'Claims paid'
+		dataType: int64
+		isHidden
+		lineageTag: f4cb03ae-1fc3-5946-a62d-b5e5414e6a83
+		summarizeBy: none
+		sourceColumn: Claims paid
+
+	partition States = m
+		mode: import
+		source =
+				let
+				    Csv = ReadCsv("States"),
+				    Typed = Table.TransformColumnTypes(Csv, {{"Month", type date}, {"State", type text}, {"Line", type text}, {"Written", Int64.Type}, {"Claims paid", Int64.Type}}, "en-US")
+				in
+				    Typed

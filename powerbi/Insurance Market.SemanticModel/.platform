@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Insurance Market"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "52735d9d-5819-5a60-8950-c2faf0f30cb8"
+  }
+}

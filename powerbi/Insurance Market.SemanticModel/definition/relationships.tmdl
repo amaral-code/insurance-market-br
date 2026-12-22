@@ -1,0 +1,16 @@
+relationship 6b3ab2db-5bef-5e4d-8f2d-3275f7932715
+	fromColumn: Insurance.Month
+	toColumn: Months.Month
+
+relationship 560ca015-3e28-5f2b-b238-de3a3de6a792
+	fromColumn: Insurance.Line
+	toColumn: Lines.Line
+
+relationship 5eb6cde6-0f96-5b33-ad4e-3af14e44b1bc
+	fromColumn: States.Month
+	toColumn: Months.Month
+
+relationship 1ec364f7-3940-51c3-873f-e445d3d2ed8e
+	fromColumn: States.Line
+	toColumn: Lines.Line
+
